@@ -1,0 +1,11 @@
+Name: Sadiku Oluwatamilore
+
+Matric Number: 23CG034154
+
+Machine Learning Algorithm Used: Random Forest Regressor 
+
+Model persistence method: Joblib
+
+Live URL: https://housing-price-predictor-lb3m.onrender.com/
+
+GitHub Link: https://github.com/Tamilore2804/Housing-Price-Predictor
